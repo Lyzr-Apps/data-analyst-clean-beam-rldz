@@ -1,0 +1,122 @@
+{
+  "agent_name": "Research Coordinator",
+  "agent_id": "699963422361782dde9da35d",
+  "description": "Coordinates the end-to-end research workflow - routes uploaded files to appropriate sub-agents, aggregates parsed data with trend analysis and report output into a unified insights dashboard",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "analysis_complete": "boolean",
+    "summary": "string",
+    "data_overview": {
+      "files_processed": "number",
+      "total_rows": "number",
+      "total_columns": "number",
+      "data_quality": "string"
+    },
+    "highlights": [
+      {
+        "metric_name": "string",
+        "value": "string",
+        "change_percent": "string",
+        "direction": "string"
+      }
+    ],
+    "trends": [
+      {
+        "pattern": "string",
+        "description": "string",
+        "confidence": "string"
+      }
+    ],
+    "anomalies": [
+      {
+        "title": "string",
+        "description": "string",
+        "severity": "string",
+        "date": "string"
+      }
+    ],
+    "report": {
+      "executive_summary": "string",
+      "key_findings": [
+        {
+          "finding": "string",
+          "impact": "string",
+          "category": "string"
+        }
+      ],
+      "anomaly_alerts": [
+        {
+          "alert": "string",
+          "severity": "string",
+          "recommendation": "string"
+        }
+      ],
+      "recommendations": [
+        {
+          "action": "string",
+          "priority": "string",
+          "expected_impact": "string"
+        }
+      ]
+    }
+  },
+  "example_response": {
+    "analysis_complete": false,
+    "summary": "sample string",
+    "data_overview": {
+      "files_processed": 0,
+      "total_rows": 0,
+      "total_columns": 0,
+      "data_quality": "sample string"
+    },
+    "highlights": [
+      {
+        "metric_name": "sample string",
+        "value": "sample string",
+        "change_percent": "sample string",
+        "direction": "sample string"
+      }
+    ],
+    "trends": [
+      {
+        "pattern": "sample string",
+        "description": "sample string",
+        "confidence": "sample string"
+      }
+    ],
+    "anomalies": [
+      {
+        "title": "sample string",
+        "description": "sample string",
+        "severity": "sample string",
+        "date": "sample string"
+      }
+    ],
+    "report": {
+      "executive_summary": "sample string",
+      "key_findings": [
+        {
+          "finding": "sample string",
+          "impact": "sample string",
+          "category": "sample string"
+        }
+      ],
+      "anomaly_alerts": [
+        {
+          "alert": "sample string",
+          "severity": "sample string",
+          "recommendation": "sample string"
+        }
+      ],
+      "recommendations": [
+        {
+          "action": "sample string",
+          "priority": "sample string",
+          "expected_impact": "sample string"
+        }
+      ]
+    }
+  }
+}

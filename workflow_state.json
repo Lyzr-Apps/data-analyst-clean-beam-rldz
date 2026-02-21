@@ -1,0 +1,58 @@
+{
+  "workflow_type": "manager_subagent",
+  "agents": {
+    "manager": {
+      "agent_id": "699963422361782dde9da35d",
+      "agent_name": "Research Coordinator",
+      "agent_type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "6999632ac066ed107671ac7f",
+        "6999632aa4f57aa46126cc52",
+        "6999632bdeebc613f1586542"
+      ]
+    },
+    "sub_agents": [
+      {
+        "agent_id": "6999632ac066ed107671ac7f",
+        "agent_name": "Data Retrieval Agent",
+        "agent_type": "sub_agent",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.2,
+        "top_p": 1,
+        "file_output": false
+      },
+      {
+        "agent_id": "6999632aa4f57aa46126cc52",
+        "agent_name": "Trend Analysis Agent",
+        "agent_type": "sub_agent",
+        "provider": "Google",
+        "model": "gemini/gemini-2.5-pro",
+        "temperature": 0.3,
+        "top_p": 1,
+        "file_output": false
+      },
+      {
+        "agent_id": "6999632bdeebc613f1586542",
+        "agent_name": "Report Generator Agent",
+        "agent_type": "sub_agent",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.4,
+        "top_p": 0.95,
+        "file_output": true
+      }
+    ]
+  },
+  "agent_ids": [
+    "699963422361782dde9da35d",
+    "6999632ac066ed107671ac7f",
+    "6999632aa4f57aa46126cc52",
+    "6999632bdeebc613f1586542"
+  ],
+  "primary_agent_id": "699963422361782dde9da35d"
+}

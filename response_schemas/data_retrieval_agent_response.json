@@ -1,0 +1,52 @@
+{
+  "agent_name": "Data Retrieval Agent",
+  "agent_id": "6999632ac066ed107671ac7f",
+  "description": "Parses and structures uploaded Excel/CSV files and documents, extracts key data points, column summaries, and metadata for downstream analysis",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "parsed_data": {
+      "file_name": "string",
+      "file_type": "string",
+      "row_count": "number",
+      "column_count": "number",
+      "columns": [
+        {
+          "name": "string",
+          "data_type": "string",
+          "sample_values": ["string"],
+          "summary": "string"
+        }
+      ],
+      "metadata": {
+        "date_range": "string",
+        "key_entities": ["string"],
+        "data_quality_notes": "string"
+      }
+    },
+    "extraction_summary": "string"
+  },
+  "example_response": {
+    "parsed_data": {
+      "file_name": "sample string",
+      "file_type": "sample string",
+      "row_count": 0,
+      "column_count": 0,
+      "columns": [
+        {
+          "name": "sample string",
+          "data_type": "sample string",
+          "sample_values": ["sample string"],
+          "summary": "sample string"
+        }
+      ],
+      "metadata": {
+        "date_range": "sample string",
+        "key_entities": ["sample string"],
+        "data_quality_notes": "sample string"
+      }
+    },
+    "extraction_summary": "sample string"
+  }
+}

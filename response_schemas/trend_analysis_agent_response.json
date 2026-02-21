@@ -1,0 +1,72 @@
+{
+  "agent_name": "Trend Analysis Agent",
+  "agent_id": "6999632aa4f57aa46126cc52",
+  "description": "Analyzes structured data to identify trends, patterns, statistical anomalies, outliers, and key performance indicators; produces highlight summaries",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "highlights": [
+      {
+        "metric_name": "string",
+        "value": "string",
+        "change_percent": "string",
+        "direction": "string"
+      }
+    ],
+    "trends": [
+      {
+        "pattern": "string",
+        "description": "string",
+        "confidence": "string"
+      }
+    ],
+    "anomalies": [
+      {
+        "title": "string",
+        "description": "string",
+        "severity": "string",
+        "date": "string"
+      }
+    ],
+    "kpis": [
+      {
+        "name": "string",
+        "value": "string",
+        "status": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "highlights": [
+      {
+        "metric_name": "sample string",
+        "value": "sample string",
+        "change_percent": "sample string",
+        "direction": "sample string"
+      }
+    ],
+    "trends": [
+      {
+        "pattern": "sample string",
+        "description": "sample string",
+        "confidence": "sample string"
+      }
+    ],
+    "anomalies": [
+      {
+        "title": "sample string",
+        "description": "sample string",
+        "severity": "sample string",
+        "date": "sample string"
+      }
+    ],
+    "kpis": [
+      {
+        "name": "sample string",
+        "value": "sample string",
+        "status": "sample string"
+      }
+    ]
+  }
+}

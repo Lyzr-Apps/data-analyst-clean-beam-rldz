@@ -1,0 +1,96 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Data Upload",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Research Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "699963422361782dde9da35d",
+      "agent_name": "Research Coordinator",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "is_manager": true,
+      "managed_agents": [
+        "6999632ac066ed107671ac7f",
+        "6999632aa4f57aa46126cc52",
+        "6999632bdeebc613f1586542"
+      ]
+    },
+    {
+      "id": "data_retrieval_agent",
+      "type": "Agent",
+      "label": "Data Retrieval Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6999632ac066ed107671ac7f",
+      "agent_name": "Data Retrieval Agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "is_subagent": true
+    },
+    {
+      "id": "trend_analysis_agent",
+      "type": "Agent",
+      "label": "Trend Analysis Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6999632aa4f57aa46126cc52",
+      "agent_name": "Trend Analysis Agent",
+      "provider": "Google",
+      "model": "gemini/gemini-2.5-pro",
+      "temperature": 0.3,
+      "top_p": 1,
+      "is_subagent": true
+    },
+    {
+      "id": "report_generator_agent",
+      "type": "Agent",
+      "label": "Report Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6999632bdeebc613f1586542",
+      "agent_name": "Report Generator Agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "is_subagent": true,
+      "file_output": true
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Insights Dashboard",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "data_retrieval_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "trend_analysis_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "report_generator_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "output_node"
+    }
+  ]
+}

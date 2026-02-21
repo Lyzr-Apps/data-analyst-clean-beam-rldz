@@ -1,0 +1,68 @@
+{
+  "agent_name": "Report Generator Agent",
+  "agent_id": "6999632bdeebc613f1586542",
+  "description": "Compiles analysis results into a structured, actionable report with executive summary, key findings, anomaly alerts, and recommendations. Outputs PDF reports.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  },
+  "response_schema": {
+    "report": {
+      "executive_summary": "string",
+      "key_findings": [
+        {
+          "finding": "string",
+          "impact": "string",
+          "category": "string"
+        }
+      ],
+      "anomaly_alerts": [
+        {
+          "alert": "string",
+          "severity": "string",
+          "recommendation": "string"
+        }
+      ],
+      "recommendations": [
+        {
+          "action": "string",
+          "priority": "string",
+          "expected_impact": "string"
+        }
+      ]
+    }
+  },
+  "example_response": {
+    "report": {
+      "executive_summary": "sample string",
+      "key_findings": [
+        {
+          "finding": "sample string",
+          "impact": "sample string",
+          "category": "sample string"
+        }
+      ],
+      "anomaly_alerts": [
+        {
+          "alert": "sample string",
+          "severity": "sample string",
+          "recommendation": "sample string"
+        }
+      ],
+      "recommendations": [
+        {
+          "action": "sample string",
+          "priority": "sample string",
+          "expected_impact": "sample string"
+        }
+      ]
+    }
+  }
+}
